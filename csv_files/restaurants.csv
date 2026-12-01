@@ -1,0 +1,85 @@
+restaurant_id,restaurant_name,cuisine_type,city
+R001,Restaurant 1,North Indian,Chennai
+R002,Restaurant 2,Biryani,Bengaluru
+R003,Restaurant 3,North Indian,Pune
+R004,Restaurant 4,South Indian,Delhi
+R005,Restaurant 5,Desserts,Chennai
+R006,Restaurant 6,North Indian,Chennai
+R007,Restaurant 7,Fast Food,Chennai
+R008,Restaurant 8,Desserts,Chennai
+R009,Restaurant 9,,Delhi
+R010,Restaurant 10,Desserts,Bengaluru
+R011,Restaurant 11,Chinese,Delhi
+R012,Restaurant 12,South Indian,Hyderabad
+R013,Restaurant 13,Desserts,Delhi
+R014,Restaurant 14,North Indian,Bengaluru
+R015,Restaurant 15,South Indian,Bengaluru
+R016,Restaurant 16,Chinese,Chennai
+R017,Restaurant 17,Fast Food,Pune
+R018,Restaurant 18,North Indian,Delhi
+R019,Restaurant 19,Chinese,Bengaluru
+R020,Restaurant 20,South Indian,Kolkata
+R021,Restaurant 21,Fast Food,Mumbai
+R022,Restaurant 22,Biryani,Mumbai
+R023,Restaurant 23,Italian,Ahmedabad
+R024,Restaurant 24,Desserts,Pune
+R025,Restaurant 25,Fast Food,Mumbai
+R026,Restaurant 26,Italian,Chennai
+R027,Restaurant 27,Fast Food,Bengaluru
+R028,Restaurant 28,Biryani,Hyderabad
+R029,Restaurant 29,Italian,Bengaluru
+R030,Restaurant 30,North Indian,Ahmedabad
+R031,Restaurant 31,Desserts,Kolkata
+R032,Restaurant 32,Italian,Mumbai
+R033,Restaurant 33,Italian,Ahmedabad
+R034,Restaurant 34,North Indian,Mumbai
+R035,Restaurant 35,Chinese,Delhi
+R036,Restaurant 36,North Indian,Delhi
+R037,Restaurant 37,Chinese,Pune
+R038,Restaurant 38,Italian,Hyderabad
+R039,Restaurant 39,Italian,Kolkata
+R040,Restaurant 40,North Indian,Mumbai
+R041,Restaurant 41,Desserts,Chennai
+R042,Restaurant 42,Italian,Ahmedabad
+R043,Restaurant 43,South Indian,Kolkata
+R044,Restaurant 44,Chinese,Ahmedabad
+R045,Restaurant 45,Italian,Kolkata
+R046,Restaurant 46,,Mumbai
+R047,Restaurant 47,Chinese,Kolkata
+R048,Restaurant 48,Chinese,Hyderabad
+R049,Restaurant 49,Chinese,Delhi
+R050,Restaurant 50,Biryani,Ahmedabad
+R051,Restaurant 51,North Indian,Mumbai
+R052,Restaurant 52,,Mumbai
+R053,Restaurant 53,North Indian,Kolkata
+R054,Restaurant 54,North Indian,Pune
+R055,Restaurant 55,Desserts,Delhi
+R056,Restaurant 56,Fast Food,Bengaluru
+R057,Restaurant 57,Fast Food,Pune
+R058,Restaurant 58,Biryani,Mumbai
+R059,Restaurant 59,Italian,Pune
+R060,Restaurant 60,Desserts,Kolkata
+R061,Restaurant 61,Desserts,Bengaluru
+R062,Restaurant 62,Chinese,Hyderabad
+R063,Restaurant 63,Chinese,Mumbai
+R064,Restaurant 64,Fast Food,Chennai
+R065,Restaurant 65,South Indian,Ahmedabad
+R066,Restaurant 66,South Indian,Mumbai
+R067,Restaurant 67,Chinese,Pune
+R068,Restaurant 68,North Indian,Hyderabad
+R069,Restaurant 69,Fast Food,Chennai
+R070,Restaurant 70,,Kolkata
+R071,Restaurant 71,Desserts,Bengaluru
+R072,Restaurant 72,Fast Food,Hyderabad
+R073,Restaurant 73,North Indian,Delhi
+R074,Restaurant 74,Chinese,Hyderabad
+R075,Restaurant 75,Chinese,Pune
+R076,Restaurant 76,North Indian,Delhi
+R077,Restaurant 77,Desserts,Delhi
+R078,Restaurant 78,Fast Food,Kolkata
+R079,Restaurant 79,,Delhi
+R080,Restaurant 80,Biryani,Bengaluru
+R064,Restaurant 64,Fast Food,Chennai
+R028,Restaurant 28,Biryani,Hyderabad
+R032,Restaurant 32,Italian,Mumbai
+R070,Restaurant 70,,Kolkata

@@ -1,0 +1,11 @@
+restaurant_id,restaurant_name,cuisine_type,total_orders,total_revenue
+R021,Restaurant 21,Fast Food,88,129610.0
+R039,Restaurant 39,Italian,86,125610.0
+R049,Restaurant 49,Chinese,89,123050.0
+R027,Restaurant 27,Fast Food,88,122050.0
+R029,Restaurant 29,Italian,89,122020.0
+R034,Restaurant 34,North Indian,93,119210.0
+R056,Restaurant 56,Fast Food,90,118500.0
+R005,Restaurant 5,Desserts,88,118120.0
+R078,Restaurant 78,Fast Food,83,116830.0
+R075,Restaurant 75,Chinese,97,115230.0

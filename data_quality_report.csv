@@ -1,0 +1,6 @@
+dataset,total_rows,duplicate_rows,null_cells,null_percentage,rows_after_cleaning
+orders,7687,187,198,0.52,7308
+customers,1020,20,40,0.98,1000
+restaurants,84,4,6,1.79,80
+order_items,19042,373,76,0.07,18520
+final_joined_dataset,,,,,18019
